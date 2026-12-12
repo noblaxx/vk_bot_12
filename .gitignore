@@ -1,0 +1,6 @@
+personal_data.py
+.env
+db/
+*.db
+__pycache__/
+*.pyc
